@@ -29,7 +29,7 @@ export class VistaEditorial {
   }
 
   setFondo(card, url) {
-    if (url) card.style.setProperty('--bg-img', `url('/${url}')`);
+    if (url) card.style.setProperty('--bg-img', `url('../${url}')`);
   }
 
    renderSavoirFaire(container, casa) {
