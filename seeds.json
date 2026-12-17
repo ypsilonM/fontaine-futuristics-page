@@ -1,0 +1,127 @@
+{
+  "colecciones": [
+    { "id": "col-gala-1", "nombre": "Nocturne", "division": "gala", "temporada": "Otoño", "anio": 2025, "inspiracion": "La noche estrellada", "descripcion": "Piezas de gala para noche, con bordados oscuros y siluetas escultóricas.", "imagen": "recursos/imagenes/vestidos/col-gala-1.jpg", "activo": true },
+    { "id": "col-gala-2", "nombre": "Éclat", "division": "gala", "temporada": "Primavera", "anio": 2026, "inspiracion": "Luz y cristal", "descripcion": "Alta costura luminosa: sedas, pedrería y tonos joya.", "imagen": "recursos/imagenes/vestidos/col-gala-2.jpg", "activo": true },
+    { "id": "col-novia-1", "nombre": "Aube", "division": "novia", "temporada": "Invierno", "anio": 2025, "inspiracion": "El amanecer", "descripcion": "Moda nupcial clásica y atemporal.", "imagen": "recursos/imagenes/vestidos/col-novia-1.jpg", "activo": true },
+    { "id": "col-novia-2", "nombre": "Cascade", "division": "novia", "temporada": "Verano", "anio": 2026, "inspiracion": "Caídas de agua", "descripcion": "Vestidos de novia con caídas fluidas y encajes.", "imagen": "recursos/imagenes/vestidos/col-novia-2.jpg", "activo": true },
+    { "id": "col-xv-1", "nombre": "Jardín", "division": "xv", "temporada": "Primavera", "anio": 2026, "inspiracion": "Flores silvestres", "descripcion": "Quinceañera inspirada en flores y jardines.", "imagen": "recursos/imagenes/vestidos/col-xv-1.jpg", "activo": true },
+    { "id": "col-xv-2", "nombre": "Princesa", "division": "xv", "temporada": "Otoño", "anio": 2025, "inspiracion": "Cuentos de hadas", "descripcion": "Volúmenes de cuento y brillo.", "imagen": "recursos/imagenes/vestidos/col-xv-2.jpg", "activo": true }
+  ],
+
+  "prendas": [
+    { "id": "HC-001", "nombre": "Medianoche", "division": "gala", "categoria": "Noche", "coleccionId": "col-gala-1", "descripcion": "Vestido de noche en seda negro con bordado floral.", "inspiracion": "El cielo nocturno", "material": "seda", "color": "negro", "silueta": "columna", "precioBase": 22000, "imagenes": ["recursos/imagenes/vestidos/hc-001-a.jpg", "recursos/imagenes/vestidos/hc-001-a.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tipoEvento": "Gala" } },
+    { "id": "HC-002", "nombre": "Escarlata", "division": "gala", "categoria": "Alfombra roja", "coleccionId": "col-gala-1", "descripcion": "Terciopelo rojo profundo, escote corazón y falda amplia.", "inspiracion": "Pasión y fuego", "material": "terciopelo", "color": "borgoña", "silueta": "princesa", "precioBase": 24500, "imagenes": ["recursos/imagenes/vestidos/hc-002-a.jpg", "recursos/imagenes/vestidos/hc-002-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "tipoEvento": "Gala" } },
+    { "id": "HC-003", "nombre": "Esmeralda", "division": "gala", "categoria": "Cóctel", "coleccionId": "col-gala-2", "descripcion": "Verde esmeralda con pedrería bordada a mano.", "inspiracion": "Bosques de Irlanda", "material": "seda", "color": "esmeralda", "silueta": "sirena", "precioBase": 26000, "imagenes": ["recursos/imagenes/vestidos/hc-003-a.jpg", "recursos/imagenes/vestidos/hc-003-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tipoEvento": "Cóctel" } },
+    { "id": "HC-004", "nombre": "Zafiro", "division": "gala", "categoria": "Noche", "coleccionId": "col-gala-2", "descripcion": "Encaje azul zafiro con aplicación de pedrería.", "inspiracion": "Océano profundo", "material": "encaje", "color": "azul royal", "silueta": "linea-a", "precioBase": 23000, "imagenes": ["recursos/imagenes/vestidos/hc-004-a.jpg", "recursos/imagenes/vestidos/hc-004-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tipoEvento": "Gala" } },
+    { "id": "HC-005", "nombre": "Aurora", "division": "gala", "categoria": "Cóctel", "coleccionId": "col-gala-1", "descripcion": "Organza dorada con flores bordadas.", "inspiracion": "Amanecer en la montaña", "material": "organza", "color": "champagne", "silueta": "linea-a", "precioBase": 21000, "imagenes": ["recursos/imagenes/vestidos/hc-005-a.jpg", "recursos/imagenes/vestidos/hc-005-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tipoEvento": "Cóctel" } },
+    { "id": "HC-006", "nombre": "Vino", "division": "gala", "categoria": "Alfombra roja", "coleccionId": "col-gala-2", "descripcion": "Terciopelo vino tinto con escote palabra de honor.", "inspiracion": "Viñedos de Europa", "material": "terciopelo", "color": "borgoña", "silueta": "princesa", "precioBase": 25000, "imagenes": ["recursos/imagenes/vestidos/hc-006-a.jpg", "recursos/imagenes/vestidos/hc-006-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "tipoEvento": "Gala" } },
+    { "id": "HC-007", "nombre": "Cobalto", "division": "gala", "categoria": "Noche", "coleccionId": "col-gala-1", "descripcion": "Seda cobalto con espalda abierta.", "inspiracion": "El mar Egeo", "material": "seda", "color": "azul royal", "silueta": "columna", "precioBase": 24000, "imagenes": ["recursos/imagenes/vestidos/hc-007-a.jpg", "recursos/imagenes/vestidos/hc-007-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tipoEvento": "Gala" } },
+    { "id": "HC-008", "nombre": "Oro Viejo", "division": "gala", "categoria": "Alfombra roja", "coleccionId": "col-gala-2", "descripcion": "Organza dorada con cristales y flores aplicadas.", "inspiracion": "La edad de oro de Hollywood", "material": "organza", "color": "champagne", "silueta": "sirena", "precioBase": 27000, "imagenes": ["recursos/imagenes/vestidos/hc-008-a.jpg", "recursos/imagenes/vestidos/hc-008-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "tipoEvento": "Gala" } },
+
+    { "id": "BR-001", "nombre": "Aube", "division": "novia", "categoria": "Ceremonia", "coleccionId": "col-novia-1", "descripcion": "Encaje marfil con velo de 3 metros.", "inspiracion": "Primera luz del día", "material": "encaje", "color": "marfil", "silueta": "linea-a", "precioBase": 32000, "imagenes": ["recursos/imagenes/vestidos/br-001-a.jpg", "recursos/imagenes/vestidos/br-001-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "largoVelo": "3m", "escote": "Corazón" } },
+    { "id": "BR-002", "nombre": "Blanca Nieves", "division": "novia", "categoria": "Ceremonia", "coleccionId": "col-novia-1", "descripcion": "Seda blanca con falda princesa.", "inspiracion": "Cuentos de hadas", "material": "seda", "color": "marfil", "silueta": "princesa", "precioBase": 35000, "imagenes": ["recursos/imagenes/vestidos/br-002-a.jpg", "recursos/imagenes/vestidos/br-002-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "largoVelo": "4m", "escote": "V" } },
+    { "id": "BR-003", "nombre": "Perla", "division": "novia", "categoria": "Civil", "coleccionId": "col-novia-2", "descripcion": "Organza con pedrería perla.", "inspiracion": "La pureza del mar", "material": "organza", "color": "marfil", "silueta": "columna", "precioBase": 30000, "imagenes": ["recursos/imagenes/vestidos/br-003-a.jpg", "recursos/imagenes/vestidos/br-003-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "largoVelo": "2m", "escote": "Redondo" } },
+    { "id": "BR-004", "nombre": "Marfil", "division": "novia", "categoria": "Recepción", "coleccionId": "col-novia-2", "descripcion": "Encaje marfil en silueta sirena.", "inspiracion": "Elegancia atemporal", "material": "encaje", "color": "marfil", "silueta": "sirena", "precioBase": 33000, "imagenes": ["recursos/imagenes/vestidos/br-004-a.jpg", "recursos/imagenes/vestidos/br-004-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "largoVelo": "3m", "escote": "Corazón" } },
+    { "id": "BR-005", "nombre": "Lila", "division": "novia", "categoria": "Civil", "coleccionId": "col-novia-1", "descripcion": "Tul lila con capas vaporosas.", "inspiracion": "Campos de lavanda", "material": "tul_bordado", "color": "lila", "silueta": "linea-a", "precioBase": 31000, "imagenes": ["recursos/imagenes/vestidos/br-005-a.jpg", "recursos/imagenes/vestidos/br-005-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "largoVelo": "2.5m", "escote": "V" } },
+    { "id": "BR-006", "nombre": "Rosa Pálido", "division": "novia", "categoria": "Recepción", "coleccionId": "col-novia-2", "descripcion": "Seda rosa pálido con flores aplicadas.", "inspiracion": "Jardín de rosas", "material": "seda", "color": "rosa", "silueta": "linea-a", "precioBase": 29000, "imagenes": ["recursos/imagenes/vestidos/br-006-a.jpg", "recursos/imagenes/vestidos/br-006-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "largoVelo": "2m", "escote": "Corazón" } },
+    { "id": "BR-007", "nombre": "Champagne", "division": "novia", "categoria": "Ceremonia", "coleccionId": "col-novia-1", "descripcion": "Encaje champagne con cristales bordados.", "inspiracion": "Burbujas y celebración", "material": "encaje", "color": "champagne", "silueta": "princesa", "precioBase": 36000, "imagenes": ["recursos/imagenes/vestidos/br-007-a.jpg", "recursos/imagenes/vestidos/br-007-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "largoVelo": "4m", "escote": "Redondo" } },
+    { "id": "BR-008", "nombre": "Nieve", "division": "novia", "categoria": "Recepción", "coleccionId": "col-novia-2", "descripcion": "Organza nieve con silueta sirena.", "inspiracion": "Invierno suave", "material": "organza", "color": "marfil", "silueta": "sirena", "precioBase": 34000, "imagenes": ["recursos/imagenes/vestidos/br-008-a.jpg", "recursos/imagenes/vestidos/br-008-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "largoVelo": "3m", "escote": "V" } },
+
+    { "id": "XV-001", "nombre": "Rosa Imperial", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-1", "descripcion": "Seda rosa con cristales bordados.", "inspiracion": "Royal Princess", "material": "seda", "color": "rosa", "silueta": "princesa", "precioBase": 18000, "imagenes": ["recursos/imagenes/vestidos/xv-001-a.jpg", "recursos/imagenes/vestidos/xv-001-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Royal Princess", "admiteCapa": true } },
+    { "id": "XV-002", "nombre": "Jardín Secreto", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-1", "descripcion": "Tul verde con flores aplicadas.", "inspiracion": "Enchanted Garden", "material": "tul_bordado", "color": "esmeralda", "silueta": "linea-a", "precioBase": 19000, "imagenes": ["recursos/imagenes/vestidos/xv-002-a.jpg", "recursos/imagenes/vestidos/xv-002-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Enchanted Garden", "admiteCapa": true } },
+    { "id": "XV-003", "nombre": "Princesa", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-2", "descripcion": "Organza rosa princesa con falda voluminosa.", "inspiracion": "Royal Princess", "material": "organza", "color": "rosa", "silueta": "princesa", "precioBase": 21000, "imagenes": ["recursos/imagenes/vestidos/xv-003-a.jpg", "recursos/imagenes/vestidos/xv-003-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "tema": "Royal Princess", "admiteCapa": false } },
+    { "id": "XV-004", "nombre": "Dulce", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-1", "descripcion": "Seda rosa con lazo al frente.", "inspiracion": "Romantic Dreams", "material": "seda", "color": "rosa", "silueta": "linea-a", "precioBase": 17000, "imagenes": ["recursos/imagenes/vestidos/xv-004-a.jpg", "recursos/imagenes/vestidos/xv-004-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Romantic Dreams", "admiteCapa": false } },
+    { "id": "XV-005", "nombre": "Estrella", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-2", "descripcion": "Tul azul con cristales.", "inspiracion": "Celestial Dreams", "material": "tul_bordado", "color": "azul royal", "silueta": "princesa", "precioBase": 20000, "imagenes": ["recursos/imagenes/vestidos/xv-005-a.jpg", "recursos/imagenes/vestidos/xv-005-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Celestial Dreams", "admiteCapa": true } },
+    { "id": "XV-006", "nombre": "Mariposa", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-2", "descripcion": "Organza lila con motivos florales.", "inspiracion": "Enchanted Garden", "material": "organza", "color": "lila", "silueta": "linea-a", "precioBase": 18500, "imagenes": ["recursos/imagenes/vestidos/xv-006-a.jpg", "recursos/imagenes/vestidos/xv-006-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Enchanted Garden", "admiteCapa": false } },
+    { "id": "XV-007", "nombre": "Reina", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-2", "descripcion": "Seda dorada con tiara incluida.", "inspiracion": "Modern Elegance", "material": "seda", "color": "champagne", "silueta": "princesa", "precioBase": 22000, "imagenes": ["recursos/imagenes/vestidos/xv-007-a.jpg", "recursos/imagenes/vestidos/xv-007-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "tema": "Modern Elegance", "admiteCapa": true } },
+    { "id": "XV-008", "nombre": "Encanto", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-1", "descripcion": "Tul rosa silueta sirena.", "inspiracion": "Romantic Dreams", "material": "tul_bordado", "color": "rosa", "silueta": "sirena", "precioBase": 19500, "imagenes": ["recursos/imagenes/vestidos/xv-008-a.jpg", "recursos/imagenes/vestidos/xv-008-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Romantic Dreams", "admiteCapa": false } },
+    { "id": "XV-009", "nombre": "Fantasía", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-2", "descripcion": "Seda morada con pedrería.", "inspiracion": "Celestial Dreams", "material": "seda", "color": "lila", "silueta": "princesa", "precioBase": 20500, "imagenes": ["recursos/imagenes/vestidos/xv-009-a.jpg", "recursos/imagenes/vestidos/xv-009-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Celestial Dreams", "admiteCapa": true } },
+    { "id": "XV-010", "nombre": "Coral", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-1", "descripcion": "Organza coral con capas.", "inspiracion": "Herencia Mexicana", "material": "organza", "color": "rosa", "silueta": "linea-a", "precioBase": 17500, "imagenes": ["recursos/imagenes/vestidos/xv-010-a.jpg", "recursos/imagenes/vestidos/xv-010-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Herencia Mexicana", "admiteCapa": false } },
+    { "id": "XV-011", "nombre": "Nube", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-1", "descripcion": "Tul blanco con capas vaporosas.", "inspiracion": "Modern Elegance", "material": "tul_bordado", "color": "marfil", "silueta": "princesa", "precioBase": 19000, "imagenes": ["recursos/imagenes/vestidos/xv-011-a.jpg", "recursos/imagenes/vestidos/xv-011-b.jpg"], "disponibilidad": "Disponible", "activo": true, "detalles": { "tema": "Modern Elegance", "admiteCapa": true } },
+    { "id": "XV-012", "nombre": "Magia", "division": "xv", "categoria": "Quinceañera", "coleccionId": "col-xv-2", "descripcion": "Seda azul con cristales bordados.", "inspiracion": "Herencia Mexicana", "material": "seda", "color": "azul royal", "silueta": "sirena", "precioBase": 21500, "imagenes": ["recursos/imagenes/vestidos/xv-012-a.jpg", "recursos/imagenes/vestidos/xv-012-b.jpg"], "disponibilidad": "Sobre pedido", "activo": true, "detalles": { "tema": "Herencia Mexicana", "admiteCapa": false } }
+  ],
+
+  "clientes": [
+    { "id": "cli-ana", "nombre": "Ana López", "correo": "ana@demo.mx", "telefono": "555-0101", "favoritos": [] },
+    { "id": "cli-maria", "nombre": "María Ruiz", "correo": "maria@demo.mx", "telefono": "555-0102", "favoritos": [] },
+    { "id": "cli-sofia", "nombre": "Sofía Torres", "correo": "sofia@demo.mx", "telefono": "555-0103", "favoritos": [] }
+  ],
+
+  "citas": [
+    { "id": "cita-1", "clienteId": "cli-ana", "servicio": "Asesoría de novia", "fecha": "2027-01-20", "hora": "11:00", "division": "novia", "prendaId": "BR-001", "cotizacionId": null, "observaciones": "", "estado": "pendiente", "fechaRegistro": "2026-11-01T10:00:00.000Z" },
+    { "id": "cita-2", "clienteId": "cli-maria", "servicio": "Asesoría de XV", "fecha": "2027-03-15", "hora": "15:00", "division": "xv", "prendaId": "XV-003", "cotizacionId": null, "observaciones": "", "estado": "confirmada", "fechaRegistro": "2026-11-05T12:00:00.000Z" },
+    { "id": "cita-3", "clienteId": "cli-sofia", "servicio": "Prueba de vestido", "fecha": "2025-06-10", "hora": "12:00", "division": "gala", "prendaId": "HC-001", "cotizacionId": null, "observaciones": "", "estado": "confirmada", "fechaRegistro": "2025-04-20T09:00:00.000Z" },
+    { "id": "cita-4", "clienteId": "cli-ana", "servicio": "Primera consulta", "fecha": "2025-03-10", "hora": "10:00", "division": "gala", "prendaId": null, "cotizacionId": null, "observaciones": "Cliente interesada en gala", "estado": "realizada", "fechaRegistro": "2025-02-01T09:00:00.000Z" }
+  ],
+
+  "cotizaciones": [
+    {
+      "id": "cot-1",
+      "fecha": "2026-11-10T09:00:00.000Z",
+      "clienteId": "cli-sofia",
+      "configuracion": {
+        "id": "cfg-1",
+        "prendaBaseId": null,
+        "precioBase": 18000,
+        "tipo": "xv",
+        "silueta": "princesa",
+        "tejido": "encaje",
+        "color": "rosa",
+        "detalles": ["cristales", "tiara"],
+        "confeccion": "medida",
+        "medidas": { "busto": 85, "cintura": 65, "cadera": 90, "estatura": 165 },
+        "incluidos": { "tejido": null, "detalles": [] }
+      },
+      "desglose": {
+        "base": 18000,
+        "tejido": 6500,
+        "detalles": [
+          { "id": "cristales", "precio": 4500 },
+          { "id": "tiara", "precio": 1800 }
+        ],
+        "confeccion": 5000
+      },
+      "totalMXN": 35800,
+      "conversion": null
+    }
+  ],
+
+  "encargos": [
+    {
+      "id": "enc-1",
+      "cotizacionId": "cot-1",
+      "clienteId": "cli-sofia",
+      "fechaEstimada": "2027-06-15",
+      "completadas": 2,
+      "historial": [
+        { "etapa": "consulta", "fecha": "2026-11-15T10:00:00.000Z" },
+        { "etapa": "aprobacion", "fecha": "2026-11-20T10:00:00.000Z" }
+      ]
+    }
+  ],
+
+  "tecnicas": [
+    { "id": "tec-1", "nombre": "Bordado a mano", "descripcion": "Bordado tradicional elaborado por artesanas mexicanas.", "imagen": "recursos/imagenes/tecnicas/tec-1.jpg", "categoria": "Bordado" },
+    { "id": "tec-2", "nombre": "Patronaje", "descripcion": "Creación de patrones base adaptados a cada silueta.", "imagen": "recursos/imagenes/tecnicas/tec-2.jpg", "categoria": "Patronaje" },
+    { "id": "tec-3", "nombre": "Drapeado", "descripcion": "Plisados y drapeados sobre maniquí.", "imagen": "recursos/imagenes/tecnicas/tec-3.jpg", "categoria": "Drapeado" },
+    { "id": "tec-4", "nombre": "Encaje de bolillos", "descripcion": "Encaje artesanal hecho con bolillos.", "imagen": "recursos/imagenes/tecnicas/tec-4.jpg", "categoria": "Encaje" },
+    { "id": "tec-5", "nombre": "Aplicación floral", "descripcion": "Flores de tela aplicadas una a una.", "imagen": "recursos/imagenes/tecnicas/tec-5.jpg", "categoria": "Aplicaciones" },
+    { "id": "tec-6", "nombre": "Costura francesa", "descripcion": "Acabado interior de alta costura hecho a mano.", "imagen": "recursos/imagenes/tecnicas/tec-6.jpg", "categoria": "Confección a medida" }
+  ],
+
+  "eventos": [
+    { "id": "evt-1", "titulo": "Desfile Nocturne", "descripcion": "Presentación de la colección Nocturne.", "fecha": "2023-03-10", "lugar": "Palacio de Bellas Artes", "imagen": "recursos/imagenes/eventos/evt-1.jpg", "coleccionId": "col-gala-1" },
+    { "id": "evt-2", "titulo": "Atelier Abierto", "descripcion": "Recorrido por el taller y proceso creativo.", "fecha": "2024-06-20", "lugar": "Atelier Maison", "imagen": "recursos/imagenes/eventos/evt-2.jpg", "coleccionId": "col-novia-1" },
+    { "id": "evt-3", "titulo": "Gala Primavera", "descripcion": "Presentación de la nueva colección de gala.", "fecha": "2027-03-15", "lugar": "Museo Tamayo", "imagen": "recursos/imagenes/eventos/evt-3.jpg", "coleccionId": "col-gala-2" },
+    { "id": "evt-4", "titulo": "Presentación XV", "descripcion": "Nueva colección de quinceañera.", "fecha": "2028-09-05", "lugar": "Hacienda San Gabriel", "imagen": "recursos/imagenes/eventos/evt-4.jpg", "coleccionId": "col-xv-1" }
+  ],
+
+  "articulos": [
+    { "id": "art-1", "titulo": "El arte del bordado", "resumen": "Un recorrido por nuestras técnicas de bordado.", "contenido": "El bordado a mano es el corazón de nuestra casa...", "imagen": "recursos/imagenes/articulos/art-1.jpg", "fecha": "2026-10-01T10:00:00.000Z", "autor": "Ana Artesana", "categoria": "Historia", "fuente": null },
+    { "id": "art-2", "titulo": "Cómo elegir vestido de novia", "resumen": "Guía para encontrar el vestido perfecto.", "contenido": "Considera silueta, material y temporada...", "imagen": "recursos/imagenes/articulos/art-2.jpg", "fecha": "2026-09-15T10:00:00.000Z", "autor": "María Estilista", "categoria": "Tendencias", "fuente": null },
+    { "id": "art-3", "titulo": "XV: tendencias 2027", "resumen": "Colores y siluetas para tu celebración.", "contenido": "Este año dominan los tonos empolvados...", "imagen": "recursos/imagenes/articulos/art-3.jpg", "fecha": "2026-08-20T10:00:00.000Z", "autor": "Sofía Trend", "categoria": "Tendencias", "fuente": null },
+    { "id": "art-4", "titulo": "Detrás del atelier", "resumen": "Un día con nuestras artesanas.", "contenido": "Cada prenda pasa por más de 40 manos...", "imagen": "recursos/imagenes/articulos/art-4.jpg", "fecha": "2026-07-10T10:00:00.000Z", "autor": "Carlos Report", "categoria": "Diseñadores", "fuente": null },
+    { "id": "art-5", "titulo": "Materiales nobles", "resumen": "Seda, encaje y organza: cuándo usar cada uno.", "contenido": "La seda aporta caída y brillo...", "imagen": "recursos/imagenes/articulos/art-5.jpg", "fecha": "2026-06-05T10:00:00.000Z", "autor": "Ana Artesana", "categoria": "Sostenibilidad", "fuente": null },
+    { "id": "art-6", "titulo": "El vestido como legado", "resumen": "Prendas que se heredan entre generaciones.", "contenido": "Muchas clientas nos traen el vestido de su madre...", "imagen": "recursos/imagenes/articulos/art-6.jpg", "fecha": "2026-05-01T10:00:00.000Z", "autor": "María Estilista", "categoria": "Moda mexicana", "fuente": null }
+  ]
+}

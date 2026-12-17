@@ -1,0 +1,133 @@
+
+@media (max-width: 1024px) {
+    .admin-dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+    nav { gap: 1.5rem; }
+    .nav-grupo { padding-left: 1rem; }
+    header h1 { 
+        font-size: 2.0rem; 
+        letter-spacing: 0.2em; 
+    }
+    .atelier-content { gap: 1rem; flex-direction: column; }
+    .atelier-resumen { position: static; width: 100%; }
+    .grid-tarjetas { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+    .vista-catalogo { padding: 1rem; }
+}
+
+@media (max-width: 850px) {
+    .vista-salon { margin: 1rem; padding: 1.5rem; }
+    .vista-salon h2 { font-size: 2rem; }
+}
+
+@media (max-width: 800px) {
+    .detalle-layout { flex-direction: column; gap: 1.5rem; padding: 1rem; }
+    .galeria { min-width: 100%; }
+    .filtros-contenedor { flex-direction: column; align-items: stretch; }
+    .historia-container { flex-direction: column; }
+    .historia-imagen { width: 100%; height: 250px; }
+    .hero-inicio h1 { font-size: 2.5rem; }
+}
+
+@media (max-width: 768px) {
+    .admin-layout { flex-direction: column; }
+    .admin-sidebar { width: 100%; padding: 1rem 0; }
+    .admin-sidebar button { text-align: center; border-left: none; border-bottom: 1px solid rgba(201, 162, 75, 0.2); }
+    .admin-sidebar button.active { border-left: none; border-bottom: 4px solid #C9A24B; }
+    .admin-sidebar .btn-volver { margin-top: 1rem; border-top: 1px dashed #C9A24B; }
+    .admin-main { padding: 1rem; }
+    .admin-dashboard-grid { grid-template-columns: 1fr; }
+    .tabla-admin { display: block; overflow-x: auto; white-space: nowrap; }
+    .admin-header-seccion { flex-direction: column; align-items: flex-start; gap: 1rem; }
+    
+    .vista-cuenta { margin: 1rem; padding: 1.5rem; }
+    .vista-cuenta h2 { font-size: 2rem; }
+    .tabs-cuenta { justify-content: center; }
+    .tab-btn { flex: 1; text-align: center; padding: 0.6rem; font-size: 0.9rem; }
+    .lista-simple li { flex-direction: column; align-items: flex-start; }
+    .lista-simple li button { width: 100%; margin-top: 0.5rem; }
+}
+
+@media (max-width: 600px) {
+    header, main { padding: .75rem; }
+    
+    nav { flex-direction: column; align-items: center; gap: 1rem; }
+    .nav-grupo { border-left: none; padding-left: 0; align-items: center; border-bottom: 1px solid rgba(201, 162, 75, 0.2); padding-bottom: 1rem; width: 100%; }
+    .nav-grupo:last-child { border-bottom: none; }
+    .nav-submenu { position: static; border: none; box-shadow: none; padding: 0.5rem 0 0 0; background: transparent; }
+    .admin-link { margin-left: 0; border-left: none; border-top: 1px dashed #C9A24B; padding-top: 1rem; }
+    nav a { font-size: 1rem; margin-bottom: 0.8rem; }
+
+    .grid-tarjetas { grid-template-columns: 1fr; }
+    .tarjeta-info h3 { font-size: 1.2rem; }
+    .btn-ver { width: 100%; }
+
+    .tabs-editorial { flex-direction: column; border-bottom: none; gap: 0.5rem; }
+    .grid-editorial-cards { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 900px) {
+    .vista-atelier { padding: 1.5rem; margin: 1rem auto; }
+    .atelier-content { flex-direction: column; gap: 1.5rem; }
+    .atelier-resumen { position: static; width: 100%; }
+    .atelier-formulario { padding: 1.5rem; width: 100%; }
+    .atelier-header h2 { font-size: 2rem; }
+}
+
+@media (max-width: 600px) {
+    .vista-atelier { padding: 1rem; }
+    .atelier-formulario { padding: 1rem; }
+    .atelier-header h2 { font-size: 1.6rem; letter-spacing: 0.1em; }
+    #medidas-container { grid-template-columns: 1fr; }
+    .atelier-nav-btns { flex-direction: column-reverse; }
+    .atelier-nav-btns button { width: 100%; }
+    .conversion-controls { flex-direction: column; }
+}
+
+@media (max-width: 768px) {
+    .card-editorial {
+        min-height: 260px;
+        padding: 1.5rem;
+        background:
+            linear-gradient(to bottom,
+                rgba(13, 33, 51, 0.97) 0%,
+                rgba(13, 33, 51, 0.9) 55%,
+                rgba(13, 33, 51, 0.45) 100%),
+            var(--bg-img) center bottom / cover no-repeat,
+            #0D2133;
+    }
+}
+
+@media (max-width: 640px) {
+    .journal-articulo {
+        grid-template-columns: 1fr;
+    }
+    .journal-figura {
+        aspect-ratio: 16 / 9;
+    }
+    .journal-meta {
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+    .journal-fecha {
+        margin-left: 0;
+        width: 100%;
+    }
+    .journal-titulo {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-header-seccion {
+        align-items: stretch;
+    }
+    .admin-tabs {
+        flex-wrap: wrap;
+    }
+    .admin-filtros {
+        flex-direction: column;
+    }
+    .admin-filtros input { min-width: 100%; }
+}
